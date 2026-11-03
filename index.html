@@ -91,7 +91,7 @@
             <textarea id="cf-message" name="message" rows="5" required></textarea>
           </div>
           <!-- Honeypot: für Menschen unsichtbar; füllt ein Bot es aus, wird die Nachricht verworfen -->
-          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div style="display:none" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="nope"></div>
           <input type="hidden" name="_subject" value="Neue Nachricht über sonja-paredes-pernia.de">
           <button type="submit">Senden</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
