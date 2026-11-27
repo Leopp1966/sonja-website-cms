@@ -106,6 +106,15 @@
         n.textContent = w.buyNote;
         col.appendChild(n);
       }
+      if (w.expose) {
+        const e = document.createElement("a");
+        e.className = "buy expose";
+        e.href = w.expose;
+        e.target = "_blank";
+        e.rel = "noopener";
+        e.textContent = w.exposeLabel || "Exposé (PDF)";
+        col.appendChild(e);
+      }
       book.appendChild(col);
       wrap.appendChild(book);
     });
